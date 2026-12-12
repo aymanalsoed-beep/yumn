@@ -2,7 +2,7 @@
    <script src="https://aaas.sa/yumn-strip.js" defer></script>
    لا يغيّر شيئًا في تصميم الموقع؛ يضيف شريطًا رفيعًا بلوني يُمن في آخر الصفحة. */
 (function(){
-  var SITES=[['دوّن','dawwin'],['لُقَط','luqat'],['مرقوم','marqum'],['دبّرها','dabbirha']];
+  var SITES=[['دوّن','dawwin'],['مرقوم','marqum'],['دبّرها','dabbirha']];
   var here=location.hostname.split('.')[0];
   var links=SITES.filter(function(s){return s[1]!==here}).map(function(s){
     return '<a href="https://'+s[1]+'.aaas.sa" style="color:inherit;text-decoration:none;margin:0 8px">'+s[0]+'</a>';}).join('·');
